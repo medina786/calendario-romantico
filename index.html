@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#742d43">
+  <meta name="description" content="Doce pequeñas cartas para volver a elegirnos. Un calendario de recuerdos hecho con amor.">
+  <title>12 días de nosotros · Para Abigail</title>
+  <link rel="icon" href="assets/corazon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script src="assets/calendario.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#calendario">Ir a las cartas</a>
+  <div id="ambiente" class="ambiente" aria-hidden="true"></div>
+  <div class="pagina">
+    <header class="cabecera">
+      <a class="marca" href="#" aria-label="Volver al inicio"><span aria-hidden="true">♡</span> nuestro pequeño diciembre</a>
+      <button class="musica" id="musicaBoton" type="button" aria-pressed="false"><span aria-hidden="true">♫</span> <span id="musicaTexto">Un poco de música</span></button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="tituloPrincipal">
+        <div class="hero-adornos" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span></div>
+        <p class="eyebrow">UN REGALO PARA <span data-novia>ABIGAIL</span></p>
+        <h1 id="tituloPrincipal">12 días de<br><em>nosotros.</em><span class="corazon-titulo" aria-hidden="true">♡</span></h1>
+        <p class="dedicatoria">Si pudiera envolver todo lo que siento por ti,<br class="solo-escritorio"> se parecería un poquito a esto.</p>
+        <p class="firma-hero">Con todo mi amor, <span data-autor>Diego</span></p>
+        <a class="boton-principal" href="#calendario">Descubre tus cartas <span aria-hidden="true">↓</span></a>
+        <p class="hero-nota">12 recuerdos · una carta cada día · siempre tú</p>
+        <div class="flor flor-izquierda" aria-hidden="true"></div>
+        <div class="flor flor-derecha" aria-hidden="true"></div>
+      </section>
+
+      <section class="coleccion" id="calendario" aria-labelledby="tituloCalendario">
+        <div class="separador" aria-hidden="true"><span></span>✧<span></span></div>
+        <div class="coleccion-encabezado">
+          <div><p class="eyebrow">PEQUEÑOS MOMENTOS, AMOR INFINITO</p><h2 id="tituloCalendario">Nuestra historia, en doce sobres.</h2></div>
+          <div class="contador"><span id="abiertasContador">00</span><span> / 12<br><small>cartas abiertas</small></span></div>
+        </div>
+        <div class="avance" role="progressbar" aria-label="Cartas abiertas" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="avance"><span id="avanceRelleno"></span></div>
+        <p class="instruccion" id="instruccion">Abre el primer sobre. Nuestra cuenta de días empieza contigo.</p>
+        <div id="modoPrueba" class="prueba" hidden><strong>Vista de prueba</strong><span>Puedes abrir las doce cartas. Este progreso es independiente del regalo.</span><button id="reiniciarPrueba" type="button">Reiniciar prueba</button></div>
+        <div class="tarjetas" id="tarjetas" aria-label="Calendario de doce días"></div>
+        <div class="nota-calendario"><span aria-hidden="true">♡</span><p id="notaCalendario">Cada carta tiene su momento. A partir de la primera, una nueva sorpresa te esperará cada medianoche.</p></div>
+      </section>
+      <section class="cierre"><span aria-hidden="true">✧</span><p>Mi parte favorita de cualquier historia<br>es cuando apareces <em>tú.</em></p><span class="cierre-firma">Para ti, una y otra vez.</span></section>
+    </main>
+    <footer>Hecho con amor por <span data-autor>Diego</span> <span aria-hidden="true">♡</span> Para <span data-novia>Abigail</span></footer>
+  </div>
+
+  <dialog id="cartaModal" class="carta-modal" aria-labelledby="cartaTitulo" aria-describedby="cartaFecha">
+    <button type="button" class="cerrar-modal" id="cerrarModal" aria-label="Cerrar carta" autofocus>×</button>
+    <div class="carta-contenido">
+      <figure class="polaroid"><div class="cinta" aria-hidden="true"></div><img id="cartaImagen" src="assets/recuerdo.svg" alt="" width="600" height="660"><figcaption id="cartaFecha"></figcaption></figure>
+      <article class="carta-texto"><p class="eyebrow" id="cartaDia"></p><h2 id="cartaTitulo"></h2><div id="cartaMensaje" class="carta-mensaje"></div><p class="firma-carta">Siempre tuyo,<br><span data-autor>Diego</span> <span aria-hidden="true">♡</span></p><div class="carta-navegacion"><button id="cartaAnterior" type="button" aria-label="Leer carta anterior">←</button><span id="cartaIndice"></span><button id="cartaSiguiente" type="button" aria-label="Leer siguiente carta desbloqueada">→</button></div></article>
+    </div>
+    <div id="confeti" aria-hidden="true"></div>
+  </dialog>
+
+  <div class="apertura" id="apertura" aria-hidden="true" hidden><div class="sobre-grande"><div class="carta-interior">Para ti ♡</div><div class="sobre-frente"></div><div class="sobre-solapa"></div><span>♡</span></div></div>
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+  <!-- Sube una canción que tengas permiso de utilizar como musica/nuestra-cancion.mp3. No hay reproducción automática. -->
+  <audio id="musicaFondo" loop preload="none"><source src="musica/nuestra-cancion.mp3" type="audio/mpeg"></audio>
+  <noscript><p class="sin-js">Activa JavaScript para abrir las cartas y guardar tu progreso.</p></noscript>
+</body>
+</html>
