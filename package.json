@@ -1,0 +1,14 @@
+{
+  "name": "doce-dias-de-nosotros",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Doce cartas, un calendario romántico y recordatorios por Gmail.",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "correo": "node scripts/enviar-correo.js",
+    "preview:correo": "node scripts/enviar-correo.js --preview",
+    "start": "node scripts/servidor.js"
+  },
+  "dependencies": { "nodemailer": "10.6.6" }
+}

@@ -1,0 +1,70 @@
+name: Una carta para ti · Notificación diaria
+
+on:
+  schedule:
+    # 15:00 UTC = 09:00 en Ciudad de México (UTC−06:00).
+    # El script sólo permite envíos reales en los 12 días de CALENDARIO_INICIO.
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+    inputs:
+      modo_prueba:
+        description: 'Enviar PRUEBA a mi GMAIL_USER (desmarca para envío real)'
+        type: boolean
+        required: true
+        default: true
+      dia_prueba:
+        description: 'Día para la prueba (1 a 12; ignorado en envío real)'
+        type: choice
+        default: '1'
+        options: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: notificacion-diaria
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CALENDARIO_INICIO: ${{ vars.CALENDARIO_INICIO }}
+      PAGE_URL: ${{ vars.PAGE_URL }}
+      NOMBRE_NOVIA: ${{ vars.NOMBRE_NOVIA || 'Abigail' }}
+      NOMBRE_REMITENTE: ${{ vars.NOMBRE_REMITENTE || 'Diego' }}
+      MODO_PRUEBA_CORREO: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_prueba && 'true' || 'false' }}
+      DIA_PRUEBA: ${{ inputs.dia_prueba || '1' }}
+    steps:
+      - name: Obtener el proyecto
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Verificar si hoy corresponde un correo
+        id: ventana
+        run: node scripts/enviar-correo.js --check
+
+      - name: Comprobar las reglas del calendario y el correo
+        if: steps.ventana.outputs.activo == 'true'
+        run: npm test
+
+      - name: Instalar Nodemailer
+        if: steps.ventana.outputs.activo == 'true'
+        # Versión exacta en package.json. No hay scripts de instalación.
+        run: npm install --omit=dev --ignore-scripts --no-audit --no-fund
+
+      - name: Enviar el recordatorio por Gmail
+        if: steps.ventana.outputs.activo == 'true'
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          DESTINATARIO_EMAIL: ${{ secrets.DESTINATARIO_EMAIL }}
+        run: node scripts/enviar-correo.js
