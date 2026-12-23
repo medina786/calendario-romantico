@@ -10,13 +10,13 @@ const diasData = [
   // DÍA 01 · El primer clic inicia el calendario real, nunca una simple visita.
   { dia: 1, titulo: 'Donde empezó todo', fechaRecuerdo: 'Nuestro primer capítulo', imagen: 'fotos/dia1.jpg', mensaje: `Abigail, hay historias que empiezan sin avisar y terminan cambiándolo todo. La nuestra es mi favorita.
 
-Quería regalarte algo que pudieras abrir despacito: un recuerdo, una sonrisa y una razón más para saber cuánto te quiero.
+Quería regalarte algo que pudieras abrir despacito: un recuerdo de amor, una sonrisa y una razón más para saber cuánto TE AMO.
 
-[Escribe aquí cómo se conocieron, qué sentiste y por qué guardas esta fotografía.]` },
+[una de nuestras primeras fotos,antes de saber que eres el amor de mi vida.]` },
   // DÍA 02 · Reemplaza la fecha por la fecha real de tu fotografía.
-  { dia: 2, titulo: 'Tu risa, mi lugar', fechaRecuerdo: 'Un día contigo', imagen: 'fotos/dia2.jpg', mensaje: `Hay una forma muy tuya de hacer que un día normal se vuelva inolvidable: reírte. Y yo podría quedarme ahí, escuchándote, mucho tiempo.
+  { dia: 2, titulo: 'Tu risa, mi lugar', fechaRecuerdo: 'Un día contigo', imagen: 'fotos/dia2.jpg', mensaje: `Hay una forma muy tuya de hacer que un día normal se vuelva inolvidable: reírte. Y yo podría quedarme ahí, escuchándote, toda mi vida.
 
-[Cuéntale qué pasó en esta foto y qué te sigue haciendo sonreír de ese momento.]` },
+[Si no estoy mal una de nustras primeras navidades juntos my love.]` },
   // DÍA 03
   { dia: 3, titulo: 'Nuestra primera aventura', fechaRecuerdo: 'Un recuerdo para volver', imagen: 'fotos/dia3.jpg', mensaje: `Contigo aprendí que una aventura no necesita estar lejos. A veces basta caminar juntos, perdernos un poquito y encontrar una historia para contar después.
 
