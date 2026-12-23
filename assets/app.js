@@ -18,49 +18,51 @@ una de nuestras primeras fotos,antes de saber que eres el amor de mi vida.` },
 
 Si no estoy mal una de nustras primeras navidades juntos my love.` },
   // DÍA 03
-  { dia: 3, titulo: 'Nuestra primera aventura', fechaRecuerdo: 'Un recuerdo para volver', imagen: 'fotos/dia3.jpg', mensaje: `Contigo aprendí que una aventura no necesita estar lejos. A veces basta caminar juntos, perdernos un poquito y encontrar una historia para contar después.
+  { dia: 3, titulo: 'Nuestras Navidades', fechaRecuerdo: 'Un recuerdo para volver', imagen: 'fotos/dia3.jpg', mensaje: `Contigo aprendí que una aventura no necesita estar lejos. A veces basta caminar juntos, perdernos un poquito y encontrar una historia para contar después.
 
-[Escribe aquí sobre ese paseo, viaje o primera salida que recuerdan con cariño.]` },
+Siempre noa la pasabamos en el centro y quien diria que años despues, seria ahi donde recuperaria tu amor.` },
   // DÍA 04
-  { dia: 4, titulo: 'Las cosas pequeñas', fechaRecuerdo: 'La belleza de lo cotidiano', imagen: 'fotos/dia4.jpg', mensaje: `También te quiero en los días que no salen en las fotos: en las pláticas sin prisa, en los mensajes de buenas noches, en las ganas de saber cómo estuvo tu día.
+  { dia: 4, titulo: 'Esa noche', fechaRecuerdo: 'La belleza de lo cotidiano', imagen: 'fotos/dia4.jpg', mensaje: `También te quiero en los días que no salen en las fotos: en las pláticas sin prisa, en los mensajes de buenas noches, en las ganas de saber cómo estuvo tu día.
 
-[Añade esos pequeños detalles de ella que hacen más bonita tu vida.]` },
+recordando nuestro primer dia de reyes despus de volver a estar juntos. ` },
   // DÍA 05
-  { dia: 5, titulo: 'Mi lugar favorito', fechaRecuerdo: 'Donde estamos juntos', imagen: 'fotos/dia5.jpg', mensaje: `Tengo lugares que me gustan mucho, pero ninguno se siente igual si tú no estás. Mi lugar favorito tiene menos que ver con una dirección y más con tu abrazo.
+  { dia: 5, titulo: 'Mi lugar favorito', fechaRecuerdo: 'Donde estamos juntos', imagen: 'fotos/dia5.jpg', mensaje: `Tengo lugares que me gustan mucho, pero ninguno se siente igual si tú no estás. Mi lugar favorito tiene menos que ver con una dirección y más con tus abrazos.
 
-[Describe un lugar especial para ustedes y por qué quisieras volver con ella.]` },
+si no estoy mal, uno de nustros aniversarios, un recordatorio de lo mucho que te amo.` },
   // DÍA 06
   { dia: 6, titulo: 'Todo lo que admiro de ti', fechaRecuerdo: 'Siempre orgulloso de ti', imagen: 'fotos/dia6.jpg', mensaje: `Me enamora lo que eres, pero también todo lo que construyes: tu manera de seguir adelante, de cuidar a quienes quieres y de poner el corazón en lo que haces.
 
-[Escribe qué admiras de ella y menciona un logro o una cualidad concreta.]` },
+desde secundaria sabia todo lo que podrias lograr mi amor de aqui para adelante y seguir mejorando juntos.` },
   // DÍA 07
   { dia: 7, titulo: 'Nuestra canción', fechaRecuerdo: 'Una melodía de nosotros', imagen: 'fotos/dia7.jpg', mensaje: `Hay canciones que ya no puedo escuchar sin pensar en ti. Como si algunos momentos se hubieran quedado viviendo entre sus notas.
 
-[Cuéntale qué canción te recuerda a ella y en qué momento se volvió especial. No hace falta copiar su letra.]` },
+no tengo una foto de ese dia, pero recuerdo que bailamos por primera vez solo tu y yo` },
   // DÍA 08
   { dia: 8, titulo: 'De tu mano', fechaRecuerdo: 'En cada versión de nosotros', imagen: 'fotos/dia8.jpg', mensaje: `Gracias por estar también cuando las cosas se complican. Por recordarme que acompañarnos es una de las formas más bonitas de querernos.
 
-[Recuerda una etapa en la que se apoyaron y dile lo que significó para ti.]` },
+Gracias por soportarme cuando soy odioso, se que no soy una persona facil gracias por seguir conmigo pese a nuestras altas y bajas.` },
   // DÍA 09
-  { dia: 9, titulo: 'Lo que sólo tú y yo sabemos', fechaRecuerdo: 'Nuestro pequeño universo', imagen: 'fotos/dia9.jpg', mensaje: `Me encanta ese mundo que hemos ido inventando: nuestras bromas, las palabras que sólo entendemos nosotros y los recuerdos que aparecen con una mirada.
+  { dia: 9, titulo: 'Lo que sólo tú y yo sabemos', fechaRecuerdo: 'Nuestro pequeño universo', imagen: 'fotos/dia9.jpg', mensaje: `Solo tu y yo sabemos por que volvimos y lo mucho que nos amamos, las palabras que sólo entendemos nosotros y los recuerdos que aparecen con una mirada.
 
-[Incluye una anécdota graciosa o una broma que sea muy de ustedes.]` },
+jajajajajaj este dia te traje de ultimo minuto, recien regresabamos y yo te traje a la posada despues d eir por una piñata, te amo muchisimo.` },
   // DÍA 10
   { dia: 10, titulo: 'Volvería a elegirte', fechaRecuerdo: 'Una elección de todos los días', imagen: 'fotos/dia10.jpg', mensaje: `Si pudiera volver al inicio con todo lo que hoy sé, volvería a acercarme a ti. Volvería a elegir esta historia, con sus aprendizajes, sus abrazos y todas sus ganas de seguir.
 
-[Dile por qué la sigues eligiendo hoy. Aquí cabe una carta tan larga como quieras.]` },
+por que preferiero un mal dia contigo, que un buen dia con otra persona, siempre tu, sobre todo y sobre tod@s` },
   // DÍA 11
   { dia: 11, titulo: 'Todo lo que nos falta', fechaRecuerdo: 'Los recuerdos que vienen', imagen: 'fotos/dia11.jpg', mensaje: `Todavía hay lugares que quiero conocer contigo, fotos que no hemos tomado y días sencillos que me ilusiona compartir. Pensar en todo eso me hace sonreír.
 
-[Escribe sus planes, un sueño compartido o una próxima aventura.]` },
+nos falta una vida juntos, pero poco a poco vamos comenzando a tener una increible historia, por que este año sea lleno de nuevas aventuras y viajes juntos.` },
   // DÍA 12 · La carta final. Puedes hacerla especialmente larga.
   { dia: 12, titulo: 'Mi regalo eres tú', fechaRecuerdo: 'Hoy y lo que venga', imagen: 'fotos/dia12.jpg', mensaje: `Llegamos a la última carta, pero no al final de nuestra historia.
 
 Gracias por ser parte de mi vida, Abigail. Por todo lo que hemos sido y por todo lo que todavía podemos ser. Si estos doce días te hicieron sonreír, ya cumplieron su propósito.
 
-[Escribe aquí tu carta final: lo que más agradeces, lo que deseas para ustedes y todo eso que quieres que ella recuerde cuando vuelva a leerla.]
+Año increible, los dos viajamos por primera vez te graduaste, tenemos trabajo de nuestras carreras, viaje por primera vezen avion y  nuevamente eres otra primera vez para mi, ya van como 50 jajajaja, es realmente complicado tratar de resumir nuestra historia en 12 fotos 
+espero haberte hecho sonreir estos dias.
+te amo corazon, salud por nosotros, deseo una vida llena de exito contigo.
 
-Te quiero. Una y otra vez.` }
+Te amo. ayer, hoy y siempre .` }
 ];
 
 // ===== FUNCIONAMIENTO · No necesitas editar a partir de aquí =====
