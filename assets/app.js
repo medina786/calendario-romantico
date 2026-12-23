@@ -10,7 +10,7 @@ const diasData = [
   // DÍA 01 · El primer clic inicia el calendario real, nunca una simple visita.
   { dia: 1, titulo: 'Donde empezó todo', fechaRecuerdo: 'Nuestro primer capítulo', imagen: 'fotos/dia1.jpg', mensaje: `Abigail, hay historias que empiezan sin avisar y terminan cambiándolo todo. La nuestra es mi favorita.
 
-Quería regalarte algo que pudieras abrir despacito: un recuerdo de amor, una sonrisa y una razón más para saber cuánto TE AMO.
+Quería regalarte algo que pudieras abrir despacito: un recuerdo de amor, una sonrisa y una razón más para saber cuánto TE AMO
 
 una de nuestras primeras fotos,antes de saber que eres el amor de mi vida.` },
   // DÍA 02 · Reemplaza la fecha por la fecha real de tu fotografía.
