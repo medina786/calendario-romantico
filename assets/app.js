@@ -12,11 +12,11 @@ const diasData = [
 
 Quería regalarte algo que pudieras abrir despacito: un recuerdo de amor, una sonrisa y una razón más para saber cuánto TE AMO.
 
-[una de nuestras primeras fotos,antes de saber que eres el amor de mi vida.]` },
+una de nuestras primeras fotos,antes de saber que eres el amor de mi vida.` },
   // DÍA 02 · Reemplaza la fecha por la fecha real de tu fotografía.
   { dia: 2, titulo: 'Tu risa, mi lugar', fechaRecuerdo: 'Un día contigo', imagen: 'fotos/dia2.jpg', mensaje: `Hay una forma muy tuya de hacer que un día normal se vuelva inolvidable: reírte. Y yo podría quedarme ahí, escuchándote, toda mi vida.
 
-[Si no estoy mal una de nustras primeras navidades juntos my love.]` },
+Si no estoy mal una de nustras primeras navidades juntos my love.` },
   // DÍA 03
   { dia: 3, titulo: 'Nuestra primera aventura', fechaRecuerdo: 'Un recuerdo para volver', imagen: 'fotos/dia3.jpg', mensaje: `Contigo aprendí que una aventura no necesita estar lejos. A veces basta caminar juntos, perdernos un poquito y encontrar una historia para contar después.
 
