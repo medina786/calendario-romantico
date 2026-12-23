@@ -1,5 +1,5 @@
 // ===== PERSONALIZA TU REGALO AQUÍ =====
-const MODO_PRUEBA = true; // Cambia a false ANTES de compartir la página con ella.
+const MODO_PRUEBA = false; // Cambia a false ANTES de compartir la página con ella.
 const NOMBRE_NOVIA = 'Abigail';
 const TU_NOMBRE = 'Diego';
 
